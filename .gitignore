@@ -1,21 +1,51 @@
-# 빌드 결과물: 소스로 언제든 다시 만들 수 있다
+HELP.md
+.gradle
 build/
-out/
-.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-# IntelliJ: 내 PC의 경로와 개인 설정이 들어 있다
-.idea/
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
 *.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
 
-# 운영체제가 만드는 파일
-.DS_Store
-Thumbs.db
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Custom ###
+# 비밀 값
+.env
+.env.*
+!.env.example
 
 # 로그
 *.log
 logs/
 
-# 비밀 값: 한 번이라도 커밋되면 히스토리에 영원히 남는다
-.env
-.env.*
-!.env.example
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
